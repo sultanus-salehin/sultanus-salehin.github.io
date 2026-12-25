@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sultanus Salehin research portfolio</title>
+<meta name="claude:search" content="Academic homepage of Sultanus Salehin, a Ph.D. student in radar signal processing and machine learning at NC State. A minimal white site in the style of academic templates, with a micro-Doppler spectrogram trace beside each page title, figure thumbnails beside selected papers, serif titles, a light and dark switch, and pages for about, research, publications, radar demos with recorded videos, awards, teaching, and a travel photography essay on New York City. Personal academic website, researcher portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: one narrow column on white, in the manner of al-folio. Type does the work; one accent colour for links only. */
+:root{--bg:#ffffff;--text:#1c1c1d;--muted:#676b73;--line:#e4e4e7;--soft:#f5f5f6;--accent:#b5121b;--font:"Roboto",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif;--serif:"Source Serif 4","Iowan Old Style",Georgia,"Times New Roman",serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1b1b1d;--text:#e7e7e8;--muted:#a3a6ad;--line:#343438;--soft:#252528;--accent:#ff8388}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1b1b1d;--text:#e7e7e8;--muted:#a3a6ad;--line:#343438;--soft:#252528;--accent:#ff8388}
+*{box-sizing:border-box}
+html{scroll-padding-top:84px}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.65 var(--font);-webkit-font-smoothing:antialiased}
+img,video,canvas{max-width:100%;display:block}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+h1,h2,h3{font-weight:400;line-height:1.25;margin:0;text-wrap:balance}
+p{margin:0 0 1em}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+.page{padding:44px 0 72px}.page[hidden]{display:none}
+.page > .wrap > h1{font:400 2.6rem/1.2 var(--serif);margin-bottom:2px}
+.page > .wrap > h1 b{font-weight:600}
+.chirp{display:block;width:230px;max-width:70%;height:18px;color:var(--accent);margin:2px 0 12px}
+.sub{color:var(--muted);margin-bottom:28px}
+h2{font-size:1.4rem;font-weight:500;margin:44px 0 14px;padding-top:22px;border-top:1px solid var(--line)}
+h3{font-size:1.08rem;font-weight:500;margin:22px 0 6px}
+.muted{color:var(--muted)}.small{font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 22px;padding-top:14px;padding-bottom:12px}
+.brand{color:var(--text);font:400 1.2rem/1.3 var(--serif);margin-right:auto;white-space:nowrap}
+.brand b{font-weight:600}
+.brand:hover{text-decoration:none}
+#theme{font:400 .9rem/1 var(--font);color:var(--muted);background:transparent;border:1px solid var(--line);border-radius:4px;padding:6px 10px;cursor:pointer}
+.nav{display:flex;flex-wrap:wrap;gap:2px 18px}
+.nav a{color:var(--text);font-size:.97rem}
+.nav a[aria-current="page"]{color:var(--accent);font-weight:500}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="chirp" viewBox="0 0 230 18"><path d="M0.0,9.0 L0.5,8.7 L1.0,8.3 L1.5,7.9 L2.0,7.6 L2.5,7.2 L3.0,6.9 L3.5,6.5 L4.0,6.1 L4.5,5.8 L5.0,5.4 L5.5,5.1 L6.0,4.7 L6.5,4.4 L7.0,4.1 L7.5,3.8 L8.0,3.5 L8.5,3.2 L9.0,3.0 L9.5,2.8 L10.0,2.6 L10.5,2.4 L11.0,2.2 L11.5,2.1 L12.0,2.1 L12.5,2.0 L13.0,2.0 L13.5,2.0 L14.0,2.1 L14.5,2.2 L15.0,2.4 L15.5,2.6 L16.0,2.8 L16.5,3.1 L17.0,3.4 L17.5,3.8 L18.0,4.2 L18.5,4.6 L19.0,5.1 L19.5,5.6 L20.0,6.1 L20.5,6.7 L21.0,7.3 L21.5,7.9 L22.0,8.5 L22.5,9.2 L23.0,9.8 L23.5,10.4 L24.0,11.1 L24.5,11.7 L25.0,12.3 L25.5,12.9 L26.0,13.4 L26.5,14.0 L27.0,14.4 L27.5,14.8 L28.0,15.2 L28.5,15.5 L29.0,15.7 L29.5,15.9 L30.0,16.0 L30.5,16.0 L31.0,15.9 L31.5,15.8 L32.0,15.5 L32.5,15.2 L33.0,14.8 L33.5,14.4 L34.0,13.8 L34.5,13.2 L35.0,12.6 L35.5,11.8 L36.0,11.1 L36.5,10.3 L37.0,9.5 L37.5,8.6 L38.0,7.8 L38.5,7.0 L39.0,6.2 L39.5,5.4 L40.0,4.7 L40.5,4.0 L41.0,3.4 L41.5,3.0 L42.0,2.6 L42.5,2.3 L43.0,2.1 L43.5,2.0 L44.0,2.1 L44.5,2.2 L45.0,2.5 L45.5,2.9 L46.0,3.5 L46.5,4.1 L47.0,4.8 L47.5,5.6 L48.0,6.5 L48.5,7.5 L49.0,8.4 L49.5,9.4 L50.0,10.4 L50.5,11.4 L51.0,12.3 L51.5,13.2 L52.0,13.9 L52.5,14.6 L53.0,15.2 L53.5,15.6 L54.0,15.9 L54.5,16.0 L55.0,16.0 L55.5,15.7 L56.0,15.4 L56.5,14.9 L57.0,14.2 L57.5,13.4 L58.0,12.5 L58.5,11.5 L59.0,10.4 L59.5,9.3 L60.0,8.2 L60.5,7.0 L61.0,6.0 L61.5,5.0 L62.0,4.1 L62.5,3.3 L63.0,2.7 L63.5,2.3 L64.0,2.1 L64.5,2.0 L65.0,2.2 L65.5,2.5 L66.0,3.1 L66.5,3.8 L67.0,4.7 L67.5,5.8 L68.0,6.9 L68.5,8.1 L69.0,9.4 L69.5,10.6 L70.0,11.8 L70.5,12.9 L71.0,13.9 L71.5,14.7 L72.0,15.4 L72.5,15.8 L73.0,16.0 L73.5,15.9 L74.0,15.6 L74.5,15.1 L75.0,14.3 L75.5,13.4 L76.0,12.3 L76.5,11.0 L77.0,9.7 L77.5,8.3 L78.0,7.0 L78.5,5.7 L79.0,4.5 L79.5,3.6 L80.0,2.8 L80.5,2.3 L81.0,2.0 L81.5,2.1 L82.0,2.4 L82.5,3.0 L83.0,3.8 L83.5,4.9 L84.0,6.1 L84.5,7.5 L85.0,9.0 L85.5,10.4 L86.0,11.8 L86.5,13.1 L87.0,14.2 L87.5,15.1 L88.0,15.7 L88.5,16.0 L89.0,15.9 L89.5,15.6 L90.0,14.9 L90.5,13.9 L91.0,12.7 L91.5,11.4 L92.0,9.8 L92.5,8.3 L93.0,6.8 L93.5,5.3 L94.0,4.1 L94.5,3.1 L95.0,2.4 L95.5,2.0 L96.0,2.1 L96.5,2.4 L97.0,3.2 L97.5,4.2 L98.0,5.5 L98.5,7.0 L99.0,8.6 L99.5,10.3 L100.0,11.9 L100.5,13.3 L101.0,14.5 L101.5,15.4 L102.0,15.9 L102.5,16.0 L103.0,15.7 L103.5,15.0 L104.0,13.9 L104.5,12.6 L105.0,11.0 L105.5,9.3 L106.0,7.6 L106.5,5.9 L107.0,4.5 L107.5,3.3 L108.0,2.5 L108.5,2.0 L109.0,2.1 L109.5,2.6 L110.0,3.5 L110.5,4.7 L111.0,6.3 L111.5,8.0 L112.0,9.8 L112.5,11.6 L113.0,13.2 L113.5,14.5 L114.0,15.4 L114.5,15.9 L115.0,15.9 L115.5,15.5 L116.0,14.5 L116.5,13.2 L117.0,11.5 L117.5,9.7 L118.0,7.8 L118.5,6.0 L119.0,4.4 L119.5,3.1 L120.0,2.3 L120.5,2.0 L121.0,2.2 L121.5,3.0 L122.0,4.2 L122.5,5.7 L123.0,7.6 L123.5,9.6 L124.0,11.5 L124.5,13.2 L125.0,14.6 L125.5,15.6 L126.0,16.0 L126.5,15.8 L127.0,15.1 L127.5,13.9 L128.0,12.3 L128.5,10.3 L129.0,8.3 L129.5,6.3 L130.0,4.6 L130.5,3.2 L131.0,2.3 L131.5,2.0 L132.0,2.3 L132.5,3.2 L133.0,4.7 L133.5,6.5 L134.0,8.5 L134.5,10.6 L135.0,12.6 L135.5,14.2 L136.0,15.4 L136.5,16.0 L137.0,15.9 L137.5,15.1 L138.0,13.8 L138.5,12.1 L139.0,10.0 L139.5,7.8 L140.0,5.7 L140.5,4.0 L141.0,2.7 L141.5,2.1 L142.0,2.1 L142.5,2.8 L143.0,4.2 L143.5,6.0 L144.0,8.2 L144.5,10.4 L145.0,12.5 L145.5,14.2 L146.0,15.4 L146.5,16.0 L147.0,15.8 L147.5,14.9 L148.0,13.3 L148.5,11.3 L149.0,9.0 L149.5,6.8 L150.0,4.7 L150.5,3.1 L151.0,2.2 L151.5,2.0 L152.0,2.6 L152.5,3.9 L153.0,5.8 L153.5,8.1 L154.0,10.4 L154.5,12.6 L155.0,14.4 L155.5,15.6 L156.0,16.0 L156.5,15.6 L157.0,14.4 L157.5,12.6 L158.0,10.3 L158.5,7.9 L159.0,5.6 L159.5,3.7 L160.0,2.5 L160.5,2.0 L161.0,2.4 L161.5,3.6 L162.0,5.5 L162.5,7.8 L163.0,10.3 L163.5,12.6 L164.0,14.5 L164.5,15.7 L165.0,16.0 L165.5,15.4 L166.0,14.0 L166.5,11.9 L167.0,9.5 L167.5,6.9 L168.0,4.7 L168.5,3.0 L169.0,2.1 L169.5,2.1 L170.0,3.1 L170.5,4.9 L171.0,7.2 L171.5,9.8 L172.0,12.3 L172.5,14.3 L173.0,15.6 L173.5,16.0 L174.0,15.4 L174.5,13.9 L175.0,11.7 L175.5,9.1 L176.0,6.5 L176.5,4.3 L177.0,2.7 L177.5,2.0 L178.0,2.4 L178.5,3.7 L179.0,5.8 L179.5,8.4 L180.0,11.1 L180.5,13.5 L181.0,15.2 L181.5,16.0 L182.0,15.7 L182.5,14.4 L183.0,12.3 L183.5,9.7 L184.0,6.9 L184.5,4.5 L185.0,2.8 L185.5,2.0 L186.0,2.4 L186.5,3.8 L187.0,6.0 L187.5,8.7 L188.0,11.5 L188.5,13.9 L189.0,15.5 L189.5,16.0 L190.0,15.4 L190.5,13.8 L191.0,11.3 L191.5,8.5 L192.0,5.7 L192.5,3.5 L193.0,2.2 L193.5,2.1 L194.0,3.1 L194.5,5.1 L195.0,7.8 L195.5,10.7 L196.0,13.3 L196.5,15.2 L197.0,16.0 L197.5,15.6 L198.0,14.0 L198.5,11.5 L199.0,8.6 L199.5,5.8 L200.0,3.5 L200.5,2.2 L201.0,2.1 L201.5,3.3 L202.0,5.5 L202.5,8.4 L203.0,11.3 L203.5,13.9 L204.0,15.5 L204.5,16.0 L205.0,15.1 L205.5,13.1 L206.0,10.3 L206.5,7.3 L207.0,4.5 L207.5,2.7 L208.0,2.0 L208.5,2.7 L209.0,4.6 L209.5,7.3 L210.0,10.4 L210.5,13.2 L211.0,15.2 L211.5,16.0 L212.0,15.4 L212.5,13.5 L213.0,10.7 L213.5,7.6 L214.0,4.7 L214.5,2.7 L215.0,2.0 L215.5,2.7 L216.0,4.7 L216.5,7.6 L217.0,10.7 L217.5,13.6 L218.0,15.4 L218.5,16.0 L219.0,15.1 L219.5,12.9 L220.0,9.8 L220.5,6.6 L221.0,3.9 L221.5,2.3 L222.0,2.1 L222.5,3.4 L223.0,5.9 L223.5,9.1 L224.0,12.3 L224.5,14.7 L225.0,15.9 L225.5,15.6 L226.0,13.8 L226.5,11.0 L227.0,7.7 L227.5,4.7 L228.0,2.6 L228.5,2.0 L229.0,3.0 L229.5,5.3 L230.0,8.5" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></symbol></svg>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#about">Sultanus <b>Salehin</b></a>
+    <nav class="nav" aria-label="Pages">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#demos">Demos</a>
+      <a href="#awards">Awards</a>
+      <a href="#teaching">Teaching</a>
+      <a href="#photography">Photography</a>
+    </nav>
+    <button type="button" id="theme" aria-label="Switch between light and dark">Dark</button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.hero{position:relative;margin:-24px 0 30px;padding:40px 0 14px;min-height:250px;display:flex;flex-direction:column}
+.hero .hero-cap{margin-top:auto;padding-top:26px}
+.hero .sub{margin-bottom:0}.hero .pitch{margin-top:26px}
+.hero h1,.hero p,.hero .chirp{position:relative}
+.hero h1{font:400 2.6rem/1.2 var(--serif);margin-bottom:2px}.hero h1 b{font-weight:600}
+.hero .sub,.hero .pitch{max-width:49%}
+.hero-sig{position:absolute;left:44%;right:0;top:10px;bottom:34px}
+.hero-sig img{width:100%;height:100%;object-fit:fill;opacity:.9}
+.hero-sig span{position:absolute;right:2px;font-size:.72rem;color:var(--muted)}
+.hero-sig .ax-d{top:0}.hero-sig .ax-t{bottom:-4px}
+.hero-cap{font-size:.8rem;color:var(--muted);margin:0}
+.pitch{font-size:1.32rem;font-weight:300;line-height:1.45;margin:0}
+@media (max-width:700px){.hero{padding-top:16px;min-height:0}.hero .sub,.hero .pitch{max-width:none}.hero-sig{position:relative;left:auto;right:auto;top:auto;bottom:auto;height:140px;margin-bottom:18px}}
+.profile{float:right;width:30%;max-width:250px;margin:4px 0 16px 28px}
+.profile img{width:100%;border-radius:6px}
+.profile figcaption{font-size:.85rem;color:var(--muted);margin-top:8px;line-height:1.45}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px;margin:18px 0 0;clear:both}
+.news{width:100%;border-collapse:collapse}
+.news th{font-weight:400;color:var(--muted);text-align:left;white-space:nowrap;vertical-align:top;padding:7px 18px 7px 0;width:1%}
+.news td{padding:7px 0;vertical-align:top}
+.sel{list-style:none;margin:0;padding:0}
+.sel li{display:grid;grid-template-columns:168px minmax(0,1fr);gap:20px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}.sel li:last-child{border-bottom:0}
+.sel img{width:168px;height:112px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:4px;padding:5px}
+.sel b{font-weight:500;display:block;margin-bottom:3px}.sel span{display:block;font-size:.93rem}
+.edu{list-style:none;margin:0;padding:0}
+.edu li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 16px;padding:7px 0}
+.lab-imgs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0 4px}
+.lab-imgs img{border-radius:6px;border:1px solid var(--line);width:100%}
+@media (max-width:600px){.sel li{grid-template-columns:104px minmax(0,1fr);gap:14px}.sel img{width:104px;height:74px;padding:3px}.profile{float:none;width:62%;margin:0 auto 22px}.lab-imgs{grid-template-columns:1fr}}
+</style>
+<section class="page" id="about">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-sig"><img src="media/tug-trace.png" alt="Micro-Doppler spectrogram of a Timed Up and Go test"><span class="ax-d" aria-hidden="true">Doppler ↑</span><span class="ax-t" aria-hidden="true">time →</span></div>
+      <h1>Sultanus <b>Salehin</b></h1>
+      <svg class="chirp" viewBox="0 0 230 18" aria-hidden="true"><use href="#chirp"/></svg>
+      <p class="sub">Ph.D. Student, Department of Electrical and Computer Engineering · NC State University</p>
+
+      <p class="pitch">I build radar systems that read human movement and health, with no camera and nothing worn on the body.</p>
+      <p class="hero-cap">The trace is the micro-Doppler signature of a Timed Up and Go test: sit to stand, walk, turn, walk back, turn, sit down.</p>
+    </div>
+
+    <figure class="profile">
+      <img src="media/portrait.jpg" alt="Sultanus Salehin standing on a beach">
+      <figcaption>Engineering Building II, 3037 / 3038<br>Raleigh, NC</figcaption>
+    </figure>
+
+    <p>I am Sultanus Salehin, a Ph.D. student in the Department of Electrical and Computer Engineering (ECE) at <a href="https://ece.ncsu.edu/">North Carolina State University</a>, working under the supervision of <a href="https://ece.ncsu.edu/people/szgurbuz/">Dr. Sevgi Z. Gurbuz</a>. I hold a Bachelor of Science in Electrical and Electronic Engineering from the <a href="https://eee.iutoic-dhaka.edu/">Islamic University of Technology</a>, and I previously pursued doctoral studies at <a href="https://www.ua.edu/">The University of Alabama</a> before transferring to NC State.</p>
+    <p>My research lies at the intersection of RF sensing, human health monitoring, and AI/ML. Specifically, I focus on radar-based human activity recognition, human skeleton estimation, and the development of personalized healthcare solutions using advanced machine learning and signal processing techniques.</p>
+    <p>I am also passionate about developing innovative systems that bridge RF antenna design, medical imaging, and AI, with the goal of advancing technologies for ambient in-home health monitoring and mobility assessment.</p>
+    <p>I have presented my research at leading conferences, including the IEEE Radar Conference, IEEE BHI, EuRAD and SPIE Defense + Commercial Sensing, and have co-authored peer-reviewed publications in the fields of RF sensing, medical imaging, and wireless communication.</p>
+    <p>Outside academic and research activities, I am a husband of my beloved wife and a <a href="https://www.manutd.com/">Manchester United</a> and <a href="https://rolltide.com/sports/football">Crimson Tide</a> supporter. I also travel and take <a href="#photography">photographs</a>.</p>
+
+    <div class="links">
+      <a href="mailto:ssalehi@ncsu.edu">ssalehi@ncsu.edu</a>
+      <a href="https://scholar.google.com/citations?user=cXneMtEAAAAJ">Google Scholar</a>
+      <a href="https://github.com/sultanus-salehin">GitHub</a>
+      <a href="https://linkedin.com/in/sultanus-salehin-025201178/">LinkedIn</a>
+      <a href="https://www.researchgate.net/profile/Sultanus-Salehin-3">ResearchGate</a>
+    </div>
+
+    <h2>News</h2>
+    <table class="news">
+      <tr><th scope="row">2026</th><td>Best Student Poster Award, 1st place, at the SRC CogniSense Annual Review, Georgia Institute of Technology.</td></tr>
+      <tr><th scope="row">May 2026</th><td>Paper on radar-based heart rate estimation at the IEEE International Radar Conference, Phoenix, AZ. IEEE AESS Challenge finalist.</td></tr>
+      <tr><th scope="row">May 2026</th><td>Completed the M.S. in Electrical Engineering at NC State.</td></tr>
+      <tr><th scope="row">Apr 2026</th><td>Presented at SPIE Defense + Commercial Sensing, National Harbor, MD.</td></tr>
+      <tr><th scope="row">Sep 2025</th><td><a href="https://ieeexplore.ieee.org/document/11162602">Paper published in IEEE Aerospace and Electronic Systems Magazine</a>. Featured in the <a href="https://ieee-aess.org/post/news/conference-recap-2025-ieee-international-radar-conference">Conference Recap: 2025 IEEE International Radar Conference</a>. Served as a reviewer for IEEE BHI 2025.</td></tr>
+      <tr><th scope="row">Aug 2025</th><td>Paper accepted for presentation at EuRAD 2025, Netherlands.</td></tr>
+      <tr><th scope="row">May 2025</th><td><a href="https://research.ece.ncsu.edu/ci4r/2025/05/07/ci4r-students-earn-accolades-at-ieee-international-radar-conference/">Best Student Paper Competition winner</a> (3rd place) at the IEEE International Radar Conference, Atlanta, GA.</td></tr>
+    </table>
+
+    <h2>Selected publications</h2>
+    <ul class="sel">
+      <li><img src="media/pub-rc25.jpg" alt="Micro-Doppler spectrogram with upper, central and lower envelopes traced on it"><div><b>Radar-Based Online Learning of Human Skeleton Keypoints Without Any Prior Real Data</b><span class="muted">S. Salehin, S. J. Kearney, S. Z. Gurbuz</span><span class="muted">IEEE RadarConf 2025 · Best Student Paper, 3rd place</span></div></li>
+      <li><img src="media/pub-eurad.jpg" alt="Block diagram of the modified CV-SincNet network"><div><b>Comparison of Real-Time Human Skeleton Estimation Using Kinematic Cycle Consistency</b><span class="muted">S. Salehin, S. J. Kearney, S. Z. Gurbuz</span><span class="muted">EuRAD 2025</span></div></li>
+      <li><img src="media/pub-asilomar.jpg" alt="Estimated skeletons compared with Vicon ground truth, before and after the kinematic cycle consistency loss"><div><b>Kinematic Cycle Consistency Using Wearables and RF Data for Improved Human Skeleton Estimation</b><span class="muted">S. Salehin, S. J. Kearney, S. Z. Gurbuz</span><span class="muted">Asilomar 2024</span></div></li>
+      <li><img src="media/pub-rc26.jpg" alt="Flow diagram of skeleton-based compensation of random body movements for heart rate estimation"><div><b>Radar-based Heart Rate Estimation via Skeleton-based Motion Compensation</b><span class="muted">M. Moiz, S. Salehin, S. Z. Gurbuz</span><span class="muted">IEEE RadarConf 2026 · AESS Challenge finalist</span></div></li>
+    </ul>
+    <p class="small" style="margin-top:10px"><a href="#publications">All publications →</a></p>
+
+    <h2>Education</h2>
+    <ul class="edu">
+      <li><span>Ph.D., Electrical Engineering · North Carolina State University</span><span class="muted">Spring 2025 – ongoing</span></li>
+      <li><span>M.S., Electrical Engineering · North Carolina State University</span><span class="muted">May 2026</span></li>
+      <li><span>Ph.D. studies · The University of Alabama</span><span class="muted">Fall 2023 – Fall 2024</span></li>
+      <li><span>B.Sc., Electrical and Electronic Engineering · Islamic University of Technology</span><span class="muted">Spring 2016 – Fall 2019</span></li>
+    </ul>
+
+    <h2>Computational Intelligence for Radar (CI4R)</h2>
+    <p>The <a href="https://research.ece.ncsu.edu/ci4r/">Computational Intelligence for Radar (CI4R) Lab</a>, led by <a href="https://scholar.google.com/citations?user=T5Uox50AAAAJ">Dr. Sevgi Z. Gurbuz</a> at North Carolina State University, focuses on advancing RF-enabled cyber-physical systems through the integration of radar sensing and machine learning. Our research encompasses the development of cognitive radar systems, automatic target recognition, and applications in human activity recognition and health monitoring. By combining physics-based modeling with data-driven approaches, we aim to enhance the robustness and accuracy of radar systems in complex environments.</p>
+    <p>Our team comprises six current graduate students and two Ph.D. graduates, collaborating on projects that bridge the gap between theoretical research and practical applications in radar-based defense, healthcare, and smart environments.</p>
+    <div class="lab-imgs">
+      <img src="media/ci4r-award.jpg" alt="Three people at the 2025 IEEE International Radar Conference holding student paper award certificates">
+      <img src="media/ci4r-bench.jpg" alt="Radar boards on a tripod and bench in the CI4R lab">
+    </div>
+
+    <h2>Antenna, Imaging &amp; Machine-Learning (AIM Lab)</h2>
+    <p>The AIM Lab at Port City International University, co-led by Sultanus Salehin and <a href="https://scholar.google.com/citations?user=4hDsXQ8AAAAJ">Akib Jayed Islam</a>, focuses on pioneering research at the intersection of antenna design, medical imaging, and artificial intelligence. Our team, comprising 15 talented undergraduate students from EEE and CSE, works on diverse projects including wireless power transfer for medical implants, medical image enhancement using GANs, wearable energy-harvesting devices, and AI-driven health diagnostics.</p>
+    <p>By merging expertise in RF sensing, signal processing, and deep learning, the AIM Lab is dedicated to creating innovative, practical solutions that address critical challenges in healthcare and smart sensing systems.</p>
+    <div class="lab-imgs">
+      <img src="media/aim-cyclegan.jpg" alt="Diagram of a CycleGAN for removing smoke from laparoscopic images, with generators, discriminators and loss terms">
+      <img src="media/aim-eyetracking.jpg" alt="Eye-tracking heatmaps over capsule endoscopy images">
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESEARCH ============ -->
+<style>
+.proj{padding:14px 0;border-bottom:1px solid var(--line)}.proj:last-of-type{border-bottom:0}
+.proj h3{margin-top:0}
+.proj .meta{color:var(--muted);font-size:.93rem;margin-bottom:6px}
+.proj p{margin-bottom:.4em}
+.plist{margin:0;padding-left:1.15em}.plist li{margin:0 0 .7em}
+.plist .meta{color:var(--muted);font-size:.93rem}
+</style>
+<section class="page" id="research">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-sig"><img src="media/trace-research.png" alt="Micro-Doppler spectrogram of a person picking up an object from the ground"><span class="ax-d" aria-hidden="true">Doppler ↑</span><span class="ax-t" aria-hidden="true">time →</span></div>
+      <h1>Research</h1>
+      <svg class="chirp" viewBox="0 0 230 18" aria-hidden="true"><use href="#chirp"/></svg>
+      <p class="sub">Smarter, non-invasive health monitoring with radio waves.</p>
+      <p class="hero-cap">The trace is the micro-Doppler signature of picking up an object from the ground.</p>
+    </div>
+
+    <p>My main focus is radio-frequency (RF) sensing for personalized health: using radar to recognize human activity, estimate the body's skeleton and monitor health in real time, with no camera and nothing worn on the body. Alongside this doctoral work I have explored three complementary areas: antenna design for medical applications, medical imaging, and applied AI/ML.</p>
+
+    <h2>Research agenda</h2>
+    <p>Over the next five years I want to turn radar from a laboratory instrument into an everyday health sensor for the home. Three steps lead there.</p>
+    <p>First, models that learn a person's skeleton and gait from synthetic data and keep adapting to that individual, with no cameras and no labelled recordings. Second, continuous vital-sign monitoring that works while people move naturally, using the estimated skeleton to separate body motion from heartbeat and breathing. Third, systems that run in real time on small, low-cost hardware and still work through walls and furniture.</p>
+    <p>The goal is ambient, privacy-preserving monitoring: one unobtrusive sensor that follows a person's mobility and health over months and flags changes early.</p>
+
+    <h2>RF sensing for personalized health</h2>
+    <p class="muted">Doctoral research at the CI4R Lab, with FMCW MIMO radar and deep learning.</p>
+
+    <div class="proj">
+      <h3>Radar-based online learning of human skeleton keypoints without any prior real data</h3>
+      <p class="meta">S. Salehin, S. J. Kearney, S. Z. Gurbuz · IEEE Radar Conference 2025, Atlanta · Best Student Paper, 3rd place · <a href="https://ieeexplore.ieee.org/abstract/document/11031991">paper</a></p>
+      <p>A two-phase pipeline for estimating skeleton keypoints from radar with no real or labelled data in advance. The model trains on simulated radar data before deployment, then fine-tunes after deployment using only micro-Doppler envelopes. A kinematic cycle consistency loss penalizes inconsistencies in joint position, velocity and motion envelope over time. The framework adapts online in real-world tests without VICON or camera ground truth, which opens the way to person-specific radar health monitoring.</p>
+    </div>
+    <div class="proj">
+      <h3>Kinematic cycle consistency using wearables and RF data for improved human skeleton estimation</h3>
+      <p class="meta">S. Salehin, S. J. Kearney, S. Z. Gurbuz · Asilomar Conference 2024 · <a href="https://ieeexplore.ieee.org/abstract/document/10942986">paper</a></p>
+      <p>RF-based skeleton estimation improved through weak supervision from wearable sensors. A hybrid framework fuses radar data with IMU-based joint angle signals and enforces plausible motion during training. Validated on simulated and experimental radar datasets, it is more robust when radar data are limited or noisy.</p>
+    </div>
+    <div class="proj">
+      <h3>Comparison of real-time human skeleton estimation using kinematic cycle consistency</h3>
+      <p class="meta">S. Salehin, S. J. Kearney, S. Z. Gurbuz · European Radar Conference (EuRAD) 2025, Amsterdam · <a href="https://ieeexplore.ieee.org/abstract/document/11234044">paper</a></p>
+    </div>
+    <div class="proj">
+      <h3>Contactless vital signs with skeleton-based motion compensation</h3>
+      <p class="meta">M. Moiz, S. Salehin, S. Z. Gurbuz · IEEE RadarConf 2026 (AESS Challenge finalist) and SPIE DCS 2026 · <a href="https://doi.org/10.1117/12.3095176">SPIE paper</a></p>
+      <p>Heart-rate and vital-sign monitoring that uses physics-guided skeleton estimation to compensate for random body movements. Supported by the IEEE AESS Challenge Grant.</p>
+    </div>
+    <div class="proj">
+      <h3>Ethogram-based personalization of human activity and agility from radar micro-Doppler signatures</h3>
+      <p class="meta">E. Kurtoğlu, S. Salehin, M. G. Amin, S. Z. Gurbuz, I. P. Kan, M. A. McKay · IEEE-EMBS BHI 2024 · <a href="https://openreview.net/forum?id=QyzDXKARLN">paper</a></p>
+      <p>Personalized radar-based activity recognition. An ethogram-based approach accounts for each individual's movement patterns, agility and variability over time, and improves classification most for subtle agility-related activities.</p>
+    </div>
+    <div class="proj">
+      <h3>RF sensing of personalized mobility: accounting for temporal variability in ethogram-based classification</h3>
+      <p class="meta">E. Kurtoğlu, S. Salehin, M. G. Amin, S. Z. Gurbuz · SPIE Defense + Commercial Sensing 2024 · <a href="https://doi.org/10.1117/12.3013747">paper</a></p>
+      <p>A multi-input multi-task learning (MIMTL) network jointly predicts activity and agility from multiple RF signal representations, inside a two-stage hierarchical classification pipeline. Personalized models trained on longitudinal radar data outperform baseline classifiers under real-world variability.</p>
+    </div>
+    <p class="small" style="margin-top:14px">See also the <a href="#demos">through-wall activity recognition demo</a>.</p>
+
+    <h2>Antenna design for medical applications</h2>
+    <p class="muted">Antennas and rectennas for wireless power transfer to implants, with the AIM Lab.</p>
+    <ul class="plist">
+      <li><b>Rectenna-based wireless power transfer for implantable bioelectronic devices.</b> A 2.4 GHz implantable patch antenna tested in a three-layer tissue model. <span class="meta">IEEE WIECON-ECE 2024 · <a href="https://doi.org/10.1109/WIECON-ECE64149.2024.10915138">paper</a></span></li>
+      <li><b>Optimization and performance evaluation of implantable rectennas for enhanced wireless power transfer efficiency.</b> A 900 MHz implantable patch antenna in a skin-fat-muscle model, with rectifier design and harmonic balance analysis. <span class="meta">ICISET 2024 · <a href="https://doi.org/10.1109/ICISET62123.2024.10939182">paper</a></span></li>
+      <li><b>Comprehensive analysis of RF-based wireless power transfer for implantable medical devices.</b> A high-efficiency rectifier built around an HSMS-2822 diode, aimed at neurostimulators and other low-power implants. <span class="meta">IEEE BECITHCON 2024 · <a href="https://doi.org/10.1109/BECITHCON64160.2024.10962739">paper</a></span></li>
+      <li><b>Enhancing wireless power transfer efficiency for medical implants: human tissue encapsulated antennas.</b> A miniaturized 900 MHz implant antenna with a single-stage rectifier, reporting 75.75% RF-to-DC efficiency. <span class="meta">IEEE PEEIACON 2024 · <a href="https://doi.org/10.1109/PEEIACON63629.2024.10800273">paper</a></span></li>
+      <li><b>Performance analysis of human tissue-embedded antennas for wireless power transfer in medical implants.</b> A 433 MHz tissue-embedded antenna and rectenna, reporting about 84.8% RF-to-DC efficiency. <span class="meta">ICEEICT 2024 · <a href="https://doi.org/10.1109/ICEEICT62016.2024.10534512">paper</a></span></li>
+      <li><b>Wireless power transmission for medical devices: harnessing energy from RF signals.</b> A dual-tone rectifier using an HSMS-2852 Schottky diode for low-power medical implants. <span class="meta">IEEE PEEIACON 2024 · <a href="https://doi.org/10.1109/PEEIACON63629.2024.10800680">paper</a></span></li>
+      <li><b>A compact two-port circularly polarized MIMO antenna for sub-6 GHz 5G applications.</b> <span class="meta">IEEE PEEIACON 2024 · <a href="https://doi.org/10.1109/PEEIACON63629.2024.10800192">paper</a></span></li>
+      <li><b>A compact wideband metamaterial absorber for radar and satellite communications at Ku and K bands.</b> A tri-layer absorber with broadband absorption from 13.86 to 27.49 GHz. <span class="meta">IEEE SPICSCON 2024 · <a href="https://doi.org/10.1109/SPICSCON64195.2024.10941682">paper</a></span></li>
+    </ul>
+
+    <h2>Medical imaging</h2>
+    <p class="muted">Image quality and visualization for diagnosis and surgery.</p>
+    <ul class="plist">
+      <li><b>LVQE: laparoscopic video quality enhancement using GAN-based smoke elimination guided by an embedded dark channel.</b> Removes surgical smoke without paired training data; PSNR 32.6 and SSIM 0.92, and a study with 25 surgeons preferred its outputs. Best Student Paper, 1st place. <span class="meta">IEEE SPICSCON 2024 · <a href="https://doi.org/10.1109/SPICSCON64195.2024.10940712">paper</a></span></li>
+      <li><b>Desmoking and perceptual quality restoration of laparoscopic videos using CycleGAN.</b> Adds inter-channel and dark channel prior losses to a CycleGAN; PSNR 38.6 and SSIM 0.94 on the LVQ dataset. <span class="meta">IEEE BECITHCON 2024 · <a href="https://doi.org/10.1109/BECITHCON64160.2024.10962766">paper</a></span></li>
+      <li><b>Perceptual quality restoration of laparoscopic videos via GAN-based smoke elimination.</b> A perceptual adversarial network with a modified SSIM and multi-scale loss; surgeons preferred it over traditional de-smoking. <span class="meta">ICISET 2024 · <a href="https://doi.org/10.1109/ICISET62123.2024.10939746">paper</a></span></li>
+      <li><b>A method for medical image visualization: integrating eye-tracking for pixel error reduction and calibration.</b> Eye-tracking combined with 536 annotated capsule endoscopy images, with calibration and pixel error correction. <span class="meta">IEEE BECITHCON 2024 · <a href="https://doi.org/10.1109/BECITHCON64160.2024.10962596">paper</a></span></li>
+      <li><b>Analysis and visualization of medical images using eye-tracking.</b> Heatmaps and fixation metrics show that expert viewers often follow circular or radial search patterns. <span class="meta">IEEE WIECON-ECE 2024 · <a href="https://doi.org/10.1109/WIECON-ECE64149.2024.10914794">paper</a></span></li>
+    </ul>
+
+    <h2>AI/ML applications</h2>
+    <p class="muted">Machine learning for healthcare and signal problems.</p>
+    <ul class="plist">
+      <li><b>A comparative analysis of feature selection methods on the accuracy of heart disease prediction models.</b> Computational methods, especially SFS and MI, outperformed clinician-guided selection; SVM and random forest models exceeded 85% accuracy on optimized subsets. <span class="meta">IEEE ICRPSET 2024 · <a href="https://doi.org/10.1109/ICRPSET64863.2024.10955882">paper</a></span></li>
+      <li><b>Covariance matrix-based DOA estimation using CNN: performance across narrow and wide grids.</b> <span class="meta">IEEE DevIC 2025 · <a href="https://ieeexplore.ieee.org/abstract/document/11012468">paper</a></span></li>
+      <li><b>Sentiment classification of Bengali book reviews using Word2Vec.</b> <span class="meta">IEEE WIECON-ECE 2024</span></li>
+      <li><b>Multi-plant disease detection and classification using neural network architectures.</b> <span class="meta">IEEE WIECON-ECE 2024</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PUBLICATIONS ============ -->
+<style>
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.filters button,.chips button,.seg button{font:400 .92rem/1 var(--font);color:var(--text);background:transparent;border:1px solid var(--line);border-radius:4px;padding:8px 12px;cursor:pointer}
+.filters button[aria-pressed="true"],.chips button[aria-pressed="true"],.seg button[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+.yr{font-size:1.4rem;font-weight:300;color:var(--muted);margin:34px 0 4px;padding-top:18px;border-top:1px solid var(--line)}
+.pubs{list-style:none;margin:0;padding:0}
+.pubs li{padding:11px 0}.pubs li[hidden]{display:none}
+.pubs .t{font-weight:500;display:block}
+.pubs .a{display:block;font-size:.95rem}
+.pubs .a b{font-weight:700}
+.pubs .v{display:block;font-size:.95rem;color:var(--muted);font-style:italic}
+.pubs .v a,.pubs .v .aw{font-style:normal}
+.pubs .aw{color:var(--text);font-weight:500}
+</style>
+<section class="page" id="publications">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-sig"><img src="media/trace-publications.png" alt="Micro-Doppler spectrogram of a person sitting down on a chair"><span class="ax-d" aria-hidden="true">Doppler ↑</span><span class="ax-t" aria-hidden="true">time →</span></div>
+      <h1>Publications</h1>
+      <svg class="chirp" viewBox="0 0 230 18" aria-hidden="true"><use href="#chirp"/></svg>
+      <p class="sub">Newest first. The full record and citation counts are on <a href="https://scholar.google.com/citations?user=cXneMtEAAAAJ">Google Scholar</a>.</p>
+      <p class="hero-cap">The trace is the micro-Doppler signature of sitting down on a chair.</p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter by topic" id="pub-filters">
+      <button type="button" data-f="all" aria-pressed="true">All</button>
+      <button type="button" data-f="rf" aria-pressed="false">RF sensing</button>
+      <button type="button" data-f="ant" aria-pressed="false">Antennas and power transfer</button>
+      <button type="button" data-f="img" aria-pressed="false">Medical imaging</button>
+      <button type="button" data-f="ai" aria-pressed="false">AI/ML</button>
+      <button type="button" data-f="other" aria-pressed="false">Other</button>
+    </div>
+    <div id="pub-list">
+    <h2 class="yr">2026</h2>
+    <ul class="pubs">
+      <li data-k="rf"><span class="t">Radar-based Heart Rate Estimation via Skeleton-based Motion Compensation</span><span class="a">Muhammad Moiz, <b>Sultanus Salehin</b>, Sevgi Z. Gurbuz</span><span class="v">IEEE International Radar Conference (RadarConf), Phoenix, AZ · <span class="aw">IEEE AESS Challenge finalist</span></span></li>
+      <li data-k="rf"><span class="t">Radar-based Vital-Sign Monitoring using Physics-Guided Skeleton Estimation by Mitigating Random Body Movements</span><span class="a">Muhammad Moiz, <b>Sultanus Salehin</b>, Sevgi Z. Gurbuz</span><span class="v">SPIE Defense + Commercial Sensing, Radar Sensor Technology, National Harbor, MD · <a href="https://doi.org/10.1117/12.3095176">paper</a></span></li>
+      <li data-k="rf"><span class="t">2025 IEEE International Radar Conference Student Paper Competition</span><span class="a">Callin A. Schone, Bryce McDaniel, Sean Kearney, <b>Sultanus Salehin</b>, Bruce Hicks, et al.</span><span class="v">IEEE Aerospace and Electronic Systems Magazine, vol. 41, no. 1 · <a href="https://ieeexplore.ieee.org/document/11162602">paper</a></span></li>
+    </ul>
+    <h2 class="yr">2025</h2>
+    <ul class="pubs">
+      <li data-k="rf"><span class="t">Comparison of Real-Time Human Skeleton Estimation Using Kinematic Cycle Consistency</span><span class="a"><b>Sultanus Salehin</b>, Sean J. Kearney, Sevgi Z. Gurbuz</span><span class="v">European Radar Conference (EuRAD), Amsterdam, Netherlands · <a href="https://ieeexplore.ieee.org/abstract/document/11234044">paper</a></span></li>
+      <li data-k="rf"><span class="t">Radar-Based Online Learning of Human Skeleton Keypoints Without Any Prior Real Data</span><span class="a"><b>Sultanus Salehin</b>, Sean J. Kearney, Sevgi Z. Gurbuz</span><span class="v">IEEE International Radar Conference (RadarConf), Atlanta, GA · <span class="aw">Best Student Paper, 3rd place</span> · <a href="https://ieeexplore.ieee.org/abstract/document/11031991">paper</a></span></li>
+      <li data-k="ai"><span class="t">Covariance Matrix-Based DOA Estimation Using CNN: Performance Across Narrow and Wide Grids</span><span class="a"><b>Sultanus Salehin</b>, Kamrul Islam, et al.</span><span class="v">IEEE DevIC · <a href="https://ieeexplore.ieee.org/abstract/document/11012468">paper</a></span></li>
+    </ul>
+    <h2 class="yr">2024</h2>
+    <ul class="pubs">
+      <li data-k="rf"><span class="t">Kinematic Cycle Consistency Using Wearables and RF Data for Improved Human Skeleton Estimation</span><span class="a"><b>Sultanus Salehin</b>, Sean J. Kearney, Sevgi Z. Gurbuz</span><span class="v">Asilomar Conference on Signals, Systems, and Computers · <a href="https://ieeexplore.ieee.org/abstract/document/10942986">paper</a></span></li>
+      <li data-k="rf"><span class="t">Ethogram-based Personalization of Human Activity and Agility from Radar Micro-Doppler Signatures</span><span class="a">Emre Kurtoglu, <b>Sultanus Salehin</b>, Moeness G. Amin, Sevgi Z. Gurbuz, Irene P. Kan, Michelle A. McKay</span><span class="v">IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI) · <a href="https://openreview.net/forum?id=QyzDXKARLN">paper</a></span></li>
+      <li data-k="rf"><span class="t">RF Sensing of Personalized Mobility: Accounting for Temporal Variability in Ethogram-Based Classification</span><span class="a">Emre Kurtoglu, <b>Sultanus Salehin</b>, Moeness G. Amin, Sevgi Z. Gurbuz</span><span class="v">Proc. SPIE 13048, Radar Sensor Technology XXVIII, SPIE Defense + Commercial Sensing · <a href="https://doi.org/10.1117/12.3013747">paper</a></span></li>
+      <li data-k="img"><span class="t">LVQE: Laparoscopic Video Quality Enhancement Using GAN-Based Smoke Elimination Guided by an Embedded Dark Channel</span><span class="a"><b>Sultanus Salehin</b>, Akib Jayed Islam, Sayem Ul Alam, Kamrul Islam, Shreya Paul, Prithy Paul</span><span class="v">IEEE SPICSCON, Khulna, Bangladesh · <span class="aw">Best Student Paper, 1st place</span> · <a href="https://ieeexplore.ieee.org/abstract/document/10940712">paper</a></span></li>
+      <li data-k="img"><span class="t">Desmoking and Perceptual Quality Restoration of Laparoscopic Videos Using CycleGAN</span><span class="a"><b>Sultanus Salehin</b>, A. J. Islam, S. U. Alam, S. Paul, K. Islam, P. Paul</span><span class="v">IEEE BECITHCON · <a href="https://doi.org/10.1109/BECITHCON64160.2024.10962766">paper</a></span></li>
+      <li data-k="img"><span class="t">Perceptual Quality Restoration of Laparoscopic Videos via GAN-Based Smoke Elimination</span><span class="a"><b>Sultanus Salehin</b>, A. J. Islam, S. U. Alam, S. Paul</span><span class="v">IEEE ICISET · <a href="https://doi.org/10.1109/ICISET62123.2024.10939746">paper</a></span></li>
+      <li data-k="img"><span class="t">A Method for Medical Image Visualization: Integrating Eye-Tracking for Pixel Error Reduction and Calibration</span><span class="a">A. J. Islam, <b>Sultanus Salehin</b>, S. U. Alam, S. Paul, P. Paul</span><span class="v">IEEE BECITHCON · <a href="https://doi.org/10.1109/BECITHCON64160.2024.10962596">paper</a></span></li>
+      <li data-k="img"><span class="t">Analysis and Visualization of Medical Images Using Eye-Tracking</span><span class="a">A. J. Islam, <b>Sultanus Salehin</b>, S. Alam, S. Paul, K. F. Ananna</span><span class="v">IEEE WIECON-ECE · <a href="https://doi.org/10.1109/WIECON-ECE64149.2024.10914794">paper</a></span></li>
+      <li data-k="ant"><span class="t">Rectenna-Based Wireless Power Transfer for Implantable Bioelectronic Devices</span><span class="a"><b>Sultanus Salehin</b>, A. J. Islam, S. Pranta, N. Das, S. Paul, S. U. Alam, T. A. Pavel, A. Uddin</span><span class="v">IEEE WIECON-ECE · <a href="https://doi.org/10.1109/WIECON-ECE64149.2024.10915138">paper</a></span></li>
+      <li data-k="ant"><span class="t">Optimization and Performance Evaluation of Implantable Rectennas for Enhanced Wireless Power Transfer Efficiency for Medical Applications</span><span class="a"><b>Sultanus Salehin</b>, A. J. Islam, S. Pranta, N. Das, S. U. Alam, N. Barua, M. Shawon</span><span class="v">IEEE ICISET · <a href="https://doi.org/10.1109/ICISET62123.2024.10939182">paper</a></span></li>
+      <li data-k="ant"><span class="t">Comprehensive Analysis of RF-Based Wireless Power Transfer for Enhancing Implantable Medical Device Performance</span><span class="a">S. Pranta, N. Barua, M. S. Rahman, <b>Sultanus Salehin</b>, S. U. Alam, A. J. Islam</span><span class="v">IEEE BECITHCON · <a href="https://doi.org/10.1109/BECITHCON64160.2024.10962739">paper</a></span></li>
+      <li data-k="ant"><span class="t">A Sustainable RF-Based Wireless Power Transfer System for Medical Applications</span><span class="a">A. J. Islam, <b>Sultanus Salehin</b>, S. U. Alam, S. Pranta, N. Das, M. S. Rahman</span><span class="v">IEEE SPICSCON</span></li>
+      <li data-k="ant"><span class="t">Performance Analysis of a Compact Wideband Metamaterial Absorber for Radar and Satellite Communications at Ku and K Bands</span><span class="a">A. J. Islam, <b>Sultanus Salehin</b>, N. Das, S. Pranta, Z. Nushiba, M. S. Rahman, S. U. Alam</span><span class="v">IEEE SPICSCON · <a href="https://doi.org/10.1109/SPICSCON64195.2024.10941682">paper</a></span></li>
+      <li data-k="ant"><span class="t">Design and Performance Analysis of a Compact Two-Port Circularly Polarized MIMO Antenna for Sub-6 GHz 5G Applications</span><span class="a">A. J. Islam, N. Das, <b>Sultanus Salehin</b>, S. Chakraborty, S. Pranta, S. U. I. Alam</span><span class="v">IEEE PEEIACON · <a href="https://doi.org/10.1109/PEEIACON63629.2024.10800192">paper</a></span></li>
+      <li data-k="ant"><span class="t">Wireless Power Transmission for Medical Devices: Harnessing Energy from RF Signals</span><span class="a">Akib Jayed Islam, <b>Sultanus Salehin</b>, Swapnil Pranta, Nobel Das, Sayem Ul Alam, Md Raihan Ahmed Shawon</span><span class="v">IEEE PEEIACON · <a href="https://doi.org/10.1109/PEEIACON63629.2024.10800680">paper</a></span></li>
+      <li data-k="ant"><span class="t">Enhancing Wireless Power Transfer Efficiency for Medical Implants: A Performance Evaluation of Human Tissue Encapsulated Antennas</span><span class="a">Akib Jayed Islam, <b>Sultanus Salehin</b>, Swapnil Pranta, Nobel Das, Md Raihan Ahmed Shawon, Rizwan Ahmed</span><span class="v">IEEE PEEIACON · <a href="https://doi.org/10.1109/PEEIACON63629.2024.10800273">paper</a></span></li>
+      <li data-k="ant"><span class="t">Performance Analysis of Human Tissue-Embedded Antennas for Enhanced Wireless Power Transfer in Medical Implants</span><span class="a">A. J. Islam, S. Pranta, <b>Sultanus Salehin</b>, N. Das, M. R. A. Shawon, S. S. Alam</span><span class="v">IEEE ICEEICT · <a href="https://doi.org/10.1109/ICEEICT62016.2024.10534512">paper</a></span></li>
+      <li data-k="ai"><span class="t">A Comparative Analysis of Feature Selection Methods on the Accuracy of Heart Disease Prediction Models</span><span class="a"><b>Sultanus Salehin</b>, A. J. Islam, A. M. Iqbal, L. Barua, K. Islam, A. Uddin</span><span class="v">IEEE ICRPSET · <a href="https://doi.org/10.1109/ICRPSET64863.2024.10955882">paper</a></span></li>
+      <li data-k="ai"><span class="t">A Comparative Study on Feature Selection Between Computational and Medical Knowledge-Driven Approaches for Heart Disease Prediction</span><span class="a">A. J. Islam, <b>Sultanus Salehin</b>, S. U. Alam, A. B. Barua, A. Uddin, S. A. Karim</span><span class="v">IEEE BECITHCON</span></li>
+      <li data-k="ai"><span class="t">A Comparative Study of Machine Learning Approaches for Sentiment Classification of Bengali Book Reviews Using Word2Vec</span><span class="a">M. I. Khalil, M. T. Alam, A. J. Islam, N. Chowdhury, S. R. Bhowmik, <b>Sultanus Salehin</b></span><span class="v">IEEE WIECON-ECE</span></li>
+      <li data-k="ai"><span class="t">A Comparative Analysis of Multi-Plant Disease Detection and Classification Using Neural Network Architectures</span><span class="a">S. R. Majumder, A. J. Islam, <b>Sultanus Salehin</b>, S. R. Bhowmik, T. Amrine, S. Nur</span><span class="v">IEEE WIECON-ECE</span></li>
+      <li data-k="other"><span class="t">Implementation of a Wearable Piezoelectric Integrated Shoe Energy Harvester</span><span class="a">A. J. Islam, <b>Sultanus Salehin</b>, S. U. Alam, S. Paul, P. Chowdhury, N. Barua, N. F. Wasi</span><span class="v">IEEE BECITHCON</span></li>
+      <li data-k="other"><span class="t">Advancing Wearable Electronics via Shoe-Integrated Piezoelectric Energy Harvesting</span><span class="a">A. J. Islam, <b>Sultanus Salehin</b>, S. Paul, P. Chowdhury, S. U. I. Alam, P. Paul</span><span class="v">IEEE SPICSCON</span></li>
+      <li data-k="other"><span class="t">Reduction of Total Harmonic Distortion (THD) in Source Current Using a Shunt Active Power Filter with PQ Theory and PI Controller</span><span class="a">A. Barua, <b>Sultanus Salehin</b>, S. U. Alam, M. A. Rashid, S. Bhowmik, S. Paul</span><span class="v">IEEE ICISET</span></li>
+      <li data-k="other"><span class="t">Fabrication and Characterization of Natural Dye Sensitized Solar Cells With Red Spinach and Henna Extracts for Enhanced Efficiency</span><span class="a">N. F. Wasi, A. J. Islam, <b>Sultanus Salehin</b>, S. Bhowmik</span><span class="v">IEEE PEEIACON</span></li>
+    </ul>
+    <h2 class="yr">2023</h2>
+    <ul class="pubs">
+      <li data-k="other"><span class="t">Design and Development of a Low-Cost IoT-Based Water Quality Monitoring System</span><span class="a"><b>Sultanus Salehin</b>, Tahseen Asma Meem, Akib Jayed Islam, Nasim Al Islam</span><span class="v">Fourth Industrial Revolution and Beyond (ICAI4IR+), Lecture Notes in Electrical Engineering, vol. 980, Springer, pp. 709–721 · <a href="https://link.springer.com/chapter/10.1007/978-981-19-8032-9_51">paper</a></span></li>
+    </ul>
+    <h2 class="yr">2020</h2>
+    <ul class="pubs">
+      <li data-k="other"><span class="t">Real-Time Lane Detection and Motion Planning in Raspberry Pi and Arduino for an Autonomous Vehicle Prototype</span><span class="a">A. Rossi, N. Ahmed, <b>Sultanus Salehin</b>, T. H. Chowdhury, G. Sarowar</span><span class="v">arXiv preprint · <a href="https://arxiv.org/abs/2009.09391">arXiv:2009.09391</a></span></li>
+    </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DEMOS ============ -->
+<style>
+.vid{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.vid video{width:100%;background:#000}
+.wide{overflow-x:auto}.wide video{min-width:640px}
+.cap{font-size:.93rem;color:var(--muted);margin:8px 0 0}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:26px 0 6px}
+.stats b{display:block;font-size:2rem;font-weight:300;line-height:1.1;font-variant-numeric:tabular-nums}
+.stats span{display:block;font-size:.92rem;color:var(--muted);line-height:1.4;margin-top:6px}
+.tw{overflow-x:auto}
+table.matrix{border-collapse:collapse;width:100%;min-width:600px;font-size:.93rem}
+.matrix th,.matrix td{padding:9px 8px;text-align:center;border-bottom:1px solid var(--line)}
+.matrix thead th{font-weight:400;color:var(--muted)}
+.matrix tbody th{text-align:left;font-weight:400;white-space:nowrap}
+.ok{color:var(--text)}.un{display:inline-block;border:1px solid var(--accent);color:var(--accent);border-radius:3px;padding:0 6px;font-size:.82rem}
+.barriers{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px}
+.barriers figure{margin:0}.barriers img{border-radius:4px;width:100%;aspect-ratio:560/1056;object-fit:cover}
+.barriers figcaption{font-size:.82rem;color:var(--muted);margin-top:6px}
+.picker{display:grid;gap:10px;margin:0 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chips span{font-size:.9rem;color:var(--muted);min-width:64px}
+.steps{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.9rem;margin:6px 0 14px}
+.steps span{padding:5px 9px;border:1px solid var(--line);border-radius:4px}
+.steps .cut{border-style:dashed;color:var(--muted)}.steps .hl{border-color:var(--accent);color:var(--accent)}
+.steps i{font-style:normal;color:var(--muted)}
+.play{border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.panes{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr)}
+.pane{position:relative;min-width:0}.pane + .pane{border-left:1px solid var(--line)}
+.pane canvas{width:100%;height:260px}
+.pane .lab{position:absolute;left:10px;top:8px;font-size:.8rem;color:var(--muted)}
+.pane .lab.on-dark{color:#dfe3ff;text-shadow:0 1px 4px #000}
+.pane .ax{position:absolute;right:8px;font-size:.72rem;color:#dfe3ff;text-shadow:0 1px 4px #000}
+.ax.t{top:8px}.ax.m{top:50%;transform:translateY(-50%)}.ax.b{bottom:8px}
+.playfoot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:12px;border-top:1px solid var(--line)}
+.seg{display:inline-flex;gap:8px}
+.readout{font-size:.9rem;color:var(--muted)}.readout b{color:var(--text);font-weight:500}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.barriers{grid-template-columns:repeat(3,minmax(0,1fr))}.panes{grid-template-columns:1fr}.pane + .pane{border-left:0;border-top:1px solid var(--line)}.pane canvas{height:210px}}
+</style>
+<section class="page" id="demos">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-sig"><img src="media/trace-demos.png" alt="Micro-Doppler spectrogram of a person walking away from the radar"><span class="ax-d" aria-hidden="true">Doppler ↑</span><span class="ax-t" aria-hidden="true">time →</span></div>
+      <h1>Demos</h1>
+      <svg class="chirp" viewBox="0 0 230 18" aria-hidden="true"><use href="#chirp"/></svg>
+      <p class="sub">RF sensing you can watch.</p>
+      <p class="hero-cap">The trace is the micro-Doppler signature of walking away from the radar.</p>
+    </div>
+
+    <h2 style="margin-top:0;border-top:0;padding-top:0">Human activity recognition through a wall, with 77 GHz radar</h2>
+    <p>A 77 GHz radar sits behind a barrier of gypsum board and stacked PVC sheets. A person moves on the other side. The system reads how they are moving from the radar return alone, live.</p>
+    <div class="vid"><div class="wide">
+      <video controls muted loop playsinline preload="none" poster="media/three-views.jpg" src="media/three-views.mp4" aria-label="Three time-matched views: the radar side where the person is hidden, the live radar display, and behind the barrier where a hand is waving"></video>
+    </div></div>
+    <p class="cap">Left: the radar side, where the person is hidden. Centre: the live radar display. Right: behind the barrier, a waving hand. The camera sees only the barrier. The radar sees the hand move. All three views show the same moment.</p>
+
+    <div class="stats">
+      <div><b>30 / 30</b><span>through-wall tests recognized: 6 barriers × 5 walking activities</span></div>
+      <div><b>85.8%</b><span>accuracy with no barrier, on people held out of training</span></div>
+      <div><b>&gt;20×</b><span>faster pre-processing than the spectrogram route</span></div>
+      <div><b>≈1 s</b><span>from radar signal to prediction</span></div>
+    </div>
+    <p class="cap">Accuracy: 5-fold test on people held out of training (10 people, 780 recordings). Timing: benchmark on Intel Core Ultra 5 and 7 processors.</p>
+
+    <h3>Six barriers, five ways of walking</h3>
+    <div class="tw">
+      <table class="matrix">
+        <thead><tr><th scope="col" style="text-align:left">Barrier</th><th scope="col">Walk toward</th><th scope="col">Walk away</th><th scope="col">Marching</th><th scope="col">Short-step walk</th><th scope="col">Walk with cane</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Gypsum only</th><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+          <tr><th scope="row">Gypsum + 2 PVC</th><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+          <tr><th scope="row">Gypsum + 4 PVC</th><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+          <tr><th scope="row">Gypsum + 6 PVC</th><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+          <tr><th scope="row">Gypsum + 8 PVC</th><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td></tr>
+          <tr><th scope="row">Gypsum + 10 PVC</th><td><span class="un">✓ uncertain</span></td><td class="ok">✓</td><td class="ok">✓</td><td class="ok">✓</td><td><span class="un">✓ uncertain</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cap">28 correct. 2 correct but flagged uncertain, at the thickest barrier only: the correct activity scored highest, but the demo labelled the result Uncertain.</p>
+
+    <h3>The barriers</h3>
+    <div class="barriers">
+      <figure><img src="media/barrier-0.jpg" alt="Radar on a tripod behind one gypsum board"><figcaption>Gypsum only</figcaption></figure>
+      <figure><img src="media/barrier-2.jpg" alt="Gypsum board with 2 PVC boards"><figcaption>+ 2 PVC</figcaption></figure>
+      <figure><img src="media/barrier-4.jpg" alt="Gypsum board with 4 PVC boards"><figcaption>+ 4 PVC</figcaption></figure>
+      <figure><img src="media/barrier-6.jpg" alt="Gypsum board with 6 PVC boards"><figcaption>+ 6 PVC</figcaption></figure>
+      <figure><img src="media/barrier-8.jpg" alt="Gypsum board with 8 PVC boards"><figcaption>+ 8 PVC</figcaption></figure>
+      <figure><img src="media/barrier-10.jpg" alt="Gypsum board with 10 PVC boards"><figcaption>+ 10 PVC</figcaption></figure>
+    </div>
+
+    <h3>Recordings of the live demo</h3>
+    <div class="picker">
+      <div class="chips" role="group" aria-label="Barrier" id="pick-barrier"><span>Barrier</span>
+        <button type="button" data-b="b6" aria-pressed="true">Gypsum + 6 PVC</button>
+        <button type="button" data-b="b10" aria-pressed="false">Gypsum + 10 PVC</button>
+      </div>
+      <div class="chips" role="group" aria-label="Activity" id="pick-activity"><span>Activity</span>
+        <button type="button" data-a="toward" aria-pressed="true">Walk toward</button>
+        <button type="button" data-a="away" aria-pressed="false">Walk away</button>
+        <button type="button" data-a="march" aria-pressed="false">Marching</button>
+        <button type="button" data-a="short" aria-pressed="false">Short-step walk</button>
+        <button type="button" data-a="cane" aria-pressed="false">Walk with cane</button>
+      </div>
+    </div>
+    <div class="vid"><video id="rec" controls muted loop playsinline preload="none" poster="media/b6-toward.jpg" src="media/b6-toward.mp4"></video></div>
+    <p class="cap" id="rec-cap" aria-live="polite">Gypsum + 6 PVC, walk toward. Natural speed.</p>
+
+    <h3>Why it is fast: prediction from raw data</h3>
+    <p>The usual route turns the radar signal into a micro-Doppler image before a network sees it. CV-SincNet learns complex sinc filters directly on the slow-time signal, so the spectrogram step disappears.</p>
+    <p class="small muted" style="margin-bottom:0">Conventional</p>
+    <div class="steps"><span>Radar signal</span><i>→</i><span>Range FFT</span><i>→</i><span class="cut">Short-time Fourier transform</span><i>→</i><span class="cut">Micro-Doppler image</span><i>→</i><span>Neural network</span><i>→</i><span>Prediction</span></div>
+    <p class="small muted" style="margin-bottom:0">CV-SincNet</p>
+    <div class="steps"><span>Radar signal</span><i>→</i><span>Range FFT</span><i>→</i><span class="hl">Slow-time signal</span><i>→</i><span class="hl">CV-SincNet</span><i>→</i><span>Prediction</span></div>
+    <p class="cap">CV-SincNet was introduced by Biswas, Ayna, S. Z. Gurbuz and A. C. Gurbuz (IEEE Transactions on Radar Systems, 2023). I worked on this real-time through-wall demonstration at the CI4R Lab.</p>
+
+    <h2>Play with radar</h2>
+    <p>A small model of what a radar sees when someone walks. The figure's limbs each move at their own speed, and the radar records those speeds as a micro-Doppler signature. Add a wall: a camera loses the person, the radar does not.</p>
+    <div class="play" id="hero-scope">
+      <div class="panes">
+        <div class="pane">
+          <canvas id="scene" role="img" aria-label="Animated walking figure with 14 skeleton joints. When the wall is added, the figure is hidden."></canvas>
+          <span class="lab">Camera</span>
+        </div>
+        <div class="pane">
+          <canvas id="spec" role="img" aria-label="Scrolling micro-Doppler spectrogram of the walking figure. It keeps running when the wall is added."></canvas>
+          <span class="lab on-dark">Radar: micro-Doppler, last 10 s</span>
+          <span class="ax t">+4.5 m/s toward</span><span class="ax m">0</span><span class="ax b">−4.5 m/s away</span>
+        </div>
+      </div>
+      <div class="playfoot">
+        <div class="seg" role="group" aria-label="Barrier">
+          <button type="button" id="wall-off" aria-pressed="true">No barrier</button>
+          <button type="button" id="wall-on" aria-pressed="false">Add a wall</button>
+        </div>
+        <div class="readout" aria-live="polite">Camera: <b id="ro-cam">person visible</b> · Radar: <b id="ro-radar">walking toward</b></div>
+      </div>
+    </div>
+    <p class="cap">Illustration generated in your browser from a simple walking model. It is not recorded radar data.</p>
+  </div>
+</section>
+
+<!-- ============ AWARDS ============ -->
+<style>
+.rows{list-style:none;margin:0;padding:0}
+.rows li{display:grid;grid-template-columns:92px minmax(0,1fr);gap:4px 16px;padding:10px 0;border-bottom:1px solid var(--line)}
+.rows li:last-child{border-bottom:0}
+.rows .y{color:var(--muted);font-variant-numeric:tabular-nums}
+.rows b{font-weight:500}.rows small{display:block;color:var(--muted);font-size:.93rem}
+@media (max-width:520px){.rows li{grid-template-columns:1fr}}
+</style>
+<section class="page" id="awards">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-sig"><img src="media/trace-awards.png" alt="Micro-Doppler spectrogram of a person standing up from a chair"><span class="ax-d" aria-hidden="true">Doppler ↑</span><span class="ax-t" aria-hidden="true">time →</span></div>
+      <h1>Grants &amp; Awards</h1>
+      <svg class="chirp" viewBox="0 0 230 18" aria-hidden="true"><use href="#chirp"/></svg>
+      <p class="sub">Co-PI on two research grants; three best paper and poster awards since 2025.</p>
+      <p class="hero-cap">The trace is the micro-Doppler signature of standing up from a chair.</p>
+    </div>
+
+    <h2 style="margin-top:0;border-top:0;padding-top:0">Grants</h2>
+    <ul class="rows">
+      <li><span class="y">2025</span><div><b>IEEE AESS Challenge Grant, Co-PI, USD 25,000</b><small>Radar-Based Heartbeat Monitoring in Dynamic Scenarios</small></div></li>
+      <li><span class="y">2025 – 2026</span><div><b>Applied Science &amp; Engineering Research Grant, Co-PI, BDT 75,000</b><small>Government of Bangladesh · Federated Learning for Privacy-Preserving Gait Recognition on Edge Devices Using IMU Data</small></div></li>
+    </ul>
+
+    <h2>Honors and awards</h2>
+    <ul class="rows">
+      <li><span class="y">2026</span><div><b>Best Student Poster Award, 1st place</b><small>SRC CogniSense Annual Review, Georgia Institute of Technology</small></div></li>
+      <li><span class="y">2026</span><div><b>IEEE AESS Challenge finalist</b><small>IEEE International Radar Conference, Phoenix, AZ</small></div></li>
+      <li><span class="y">2025</span><div><b>Best Student Paper, 3rd place</b><small>IEEE International Radar Conference, Atlanta, GA</small></div></li>
+      <li><span class="y">2025</span><div><b>Best Student Poster Award, 3rd place</b><small>NC State ECE GSA Research Symposium</small></div></li>
+      <li><span class="y">2025</span><div><b>Finalist, IEEE BHI Data Challenge</b><small>Atlanta, GA</small></div></li>
+      <li><span class="y">2025</span><div><b>Finalist, NC State University-Wide Research Symposium</b></div></li>
+      <li><span class="y">2025</span><div><b>Finalist, NC State AI Research Symposium</b></div></li>
+      <li><span class="y">2025</span><div><b>Finalist, NC State Product Innovation Student Showcase</b></div></li>
+      <li><span class="y">2024</span><div><b>Best Student Paper, 1st place</b><small>IEEE SPICSCON, Khulna, Bangladesh</small></div></li>
+      <li><span class="y">2016 – 2019</span><div><b>OIC Full-Funded Scholarship</b><small>Islamic University of Technology</small></div></li>
+      <li><span class="y">2012 – 2016</span><div><b>Meritorious Scholarship</b><small>Government of the People's Republic of Bangladesh</small></div></li>
+    </ul>
+
+    <h2>Service</h2>
+    <ul class="rows">
+      <li><span class="y">Journals</span><div><b>Reviewer</b><small>IEEE Transactions on Radar Systems</small><small>IEEE Transactions on Aerospace and Electronic Systems (TAES)</small></div></li>
+      <li><span class="y">2025</span><div><b>Reviewer</b><small>IEEE-EMBS International Conference on Biomedical and Health Informatics (BHI)</small></div></li>
+      <li><span class="y">2021 – 2023</span><div><b>Faculty advisor</b><small>IEEE PCIU Student Branch, PCIU Robotics Club, PCIU Volunteers</small></div></li>
+      <li><span class="y">2021</span><div><b>Organizing and technical committee member</b><small>ICSDTIR 2021 international conference</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ TEACHING ============ -->
+<section class="page" id="teaching">
+  <div class="wrap">
+    <div class="hero">
+      <div class="hero-sig"><img src="media/trace-teaching.png" alt="Micro-Doppler spectrogram of a person lying down on a floor bed"><span class="ax-d" aria-hidden="true">Doppler ↑</span><span class="ax-t" aria-hidden="true">time →</span></div>
+      <h1>Teaching</h1>
+      <svg class="chirp" viewBox="0 0 230 18" aria-hidden="true"><use href="#chirp"/></svg>
+      <p class="sub">Three and a half years as a university lecturer, and graduate teaching at two U.S. universities.</p>
+      <p class="hero-cap">The trace is the micro-Doppler signature of lying down on a floor bed.</p>
+    </div>
+    <ul class="rows">
+      <li><span class="y">Aug 2025 – present</span><div><b>ECE 331: Principles of Electrical Engineering</b><small>Graduate Teaching Assistant · North Carolina State University</small><p style="margin:6px 0 0">Grade homework, quizzes and lab reports, and hold office hours for one-on-one support.</p></div></li>
+      <li><span class="y">Aug – Dec 2024</span><div><b>ECE 370: Signals &amp; Systems</b><small>Graduate Teaching Assistant · The University of Alabama</small><p style="margin:6px 0 0">Taught convolution, Fourier analysis and sampling through lab sessions, problem-solving demonstrations and MATLAB-based exercises. Graded coursework and held office hours.</p></div></li>
+      <li><span class="y">Jan 2020 – Jul 2023</span><div><b>Lecturer, Department of Electrical and Electronic Engineering</b><small>Port City International University, Chattogram, Bangladesh</small><p style="margin:6px 0 0">Designed course curricula and materials, and delivered lectures, tutorials, workshops and seminars for undergraduate EEE courses. Assessed student performance and worked with faculty to improve teaching methods.</p></div></li>
+      <li><span class="y">Nov 2021 – Jul 2023</span><div><b>Head, Departmental Research Committee</b><small>Port City International University</small><p style="margin:6px 0 0">Led the committee, matched undergraduate students with thesis supervisors and supervised final-year projects.</p></div></li>
+      <li><span class="y">Nov 2021 – Jul 2023</span><div><b>Assistant Proctor</b><small>Port City International University</small><p style="margin:6px 0 0">Advised students on university regulations and oversaw examination procedures.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PHOTOGRAPHY ============ -->
+<style>
+.essay p{max-width:68ch}
+.grid{columns:3;column-gap:10px;margin:16px 0 26px}
+.grid button{display:block;width:100%;padding:0;margin:0 0 10px;border:0;background:none;cursor:zoom-in;break-inside:avoid}
+.grid img{width:100%;border-radius:4px}
+#lightbox{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.9);display:grid;place-items:center;padding:16px;cursor:zoom-out}
+#lightbox[hidden]{display:none}
+#lightbox img{max-width:100%;max-height:calc(100vh - 32px);border-radius:4px}
+@media (max-width:600px){.grid{columns:2}}
+</style>
+<section class="page" id="photography">
+  <div class="wrap essay">
+    <div class="hero">
+      <div class="hero-sig"><img src="media/trace-photography.png" alt="Micro-Doppler spectrogram of a person getting up from an elevated bed"><span class="ax-d" aria-hidden="true">Doppler ↑</span><span class="ax-t" aria-hidden="true">time →</span></div>
+      <h1>Travels &amp; Photography</h1>
+      <svg class="chirp" viewBox="0 0 230 18" aria-hidden="true"><use href="#chirp"/></svg>
+      <p class="sub">Away from the lab I travel with a camera, usually the one in my phone.</p>
+      <p class="hero-cap">The trace is the micro-Doppler signature of getting up from an elevated bed.</p>
+    </div>
+
+    <h2 style="margin-top:0;border-top:0;padding-top:0">New York City: A Journey in 28 Frames</h2>
+
+    <h3>The First Impressions</h3>
+    <p>New York isn’t just a destination — it’s an unfolding novel written in steel, stone, and neon. Every corner hides a stage, every street hums a melody, and every person becomes part of the story. I didn’t come to the city with a script — I let the city write it for me. The journey began in a tucked-away street glowing with overhead string lights. Beneath the soft blue and amber bulbs, rows of tables stretched out, protected by umbrellas in bold shades of blue and orange. The scene felt less like dining and more like celebration, as though the street itself had been transformed into a living room for the city.</p>
+    <p>From there, the skyline pulled me upward. Between towering glass walls, the One World Trade Center reached for the heavens, its mirror-like façade scattering reflections of clouds. It wasn’t just a building — it was a beacon. The Oculus spread out nearby, its ribs arching like the wings of a futuristic bird in flight. Standing beneath its cavernous ceiling, I felt small but grounded. Hanging proudly inside, American flags draped down — symbols of resilience suspended in the light that streamed through narrow skylights.</p>
+    <div class="grid">
+      <button type="button"><img src="media/nyc-01.jpg" alt="One World Trade Center seen from below between glass towers"></button>
+      <button type="button"><img src="media/nyc-02.jpg" alt="The white ribs of the Oculus against a blue sky"></button>
+      <button type="button"><img src="media/nyc-03.jpg" alt="A street of outdoor tables under string lights and blue umbrellas"></button>
+    </div>
+
+    <h3>Bridges and Rivers</h3>
+    <p>Few things capture New York’s essence like its bridges. The Brooklyn Bridge carried me forward across wooden planks, surrounded by webs of steel cables. Stickers and graffiti clung to the sides, telling stories of countless travelers who, like me, wanted to leave a trace. Not far away, the Manhattan Bridge stood with a quiet confidence, its steel blue frame bold against the sky. Side by side, these bridges seemed to whisper of history and ambition — old stone beside painted steel, each carrying generations across the East River. The river itself was alive with stories. A sailboat, sails full and bright, cut across the horizon, a timeless reminder of the city’s maritime roots. Moments later, a sleek cruise ship slid beneath the bridge, its decks filled with laughter and motion.</p>
+    <div class="grid">
+      <button type="button"><img src="media/nyc-04.jpg" alt="A cruise boat passing the Brooklyn Bridge, framed by bare branches"></button>
+      <button type="button"><img src="media/nyc-05.jpg" alt="A sailboat in front of the Brooklyn waterfront skyline"></button>
+      <button type="button"><img src="media/nyc-06.jpg" alt="A stone tower of the Brooklyn Bridge"></button>
+      <button type="button"><img src="media/nyc-07.jpg" alt="The blue steel tower of the Manhattan Bridge"></button>
+      <button type="button"><img src="media/nyc-08.jpg" alt="The Brooklyn Bridge walkway under its web of cables"></button>
+      <button type="button"><img src="media/nyc-09.jpg" alt="Stickers and keepsakes covering a fence on the Brooklyn Bridge"></button>
+    </div>
+
+    <h3>Streets That Speak</h3>
+    <p>What struck me most about New York was how its walls spoke. Some did so with history: an inscription painted high on a brick wall, declaring in Arabic and English that “This book belongs to its owner Fathallah Saad,” dated 1892. Below it, Eduardo Kobra’s riot of color brought Mother Teresa and Gandhi face-to-face, symbols of peace against a kaleidoscope backdrop. Elsewhere, street art took a grittier form. A massive monochrome mural stretched across a wall, raw and unpolished, graffiti tagging its edges. It was chaotic, even unsettling — but honest, in a way that polished galleries could never be. Even the smallest details had voices. A pair of golden awnings glowed in the afternoon sun against an old building’s façade, their light cutting diagonal shadows across the stone. A café door painted in bold blue reflected my own silhouette as I paused, reminding me that in New York, you’re never just a visitor — you’re part of the scene.</p>
+    <div class="grid">
+      <button type="button"><img src="media/nyc-10.jpg" alt="A painted wall inscription in Arabic and English above a colourful mural"></button>
+      <button type="button"><img src="media/nyc-11.jpg" alt="A large monochrome mural with graffiti across it"></button>
+      <button type="button"><img src="media/nyc-12.jpg" alt="Golden awnings casting diagonal shadows on a stone facade"></button>
+      <button type="button"><img src="media/nyc-13.jpg" alt="A blue café door reflecting the photographer"></button>
+    </div>
+
+    <h3>The City at Play</h3>
+    <p>Life pulsed under colorful umbrellas again, this time with a chalkboard promising Labor Day specials. A waiter weaved effortlessly between tables, balancing menus and smiles as string lights shimmered above. It wasn’t just dinner service — it was theater, staged on cobblestones. In Central Park, play took on a different rhythm. At Bethesda Terrace, the angel of the fountain spread her wings, water cascading into the pool below as rowboats drifted behind. The arches nearby carried music — a guitarist sat with his instrument, sending soft melodies bouncing through tiled ceilings, stopping strangers in their tracks.</p>
+    <div class="grid">
+      <button type="button"><img src="media/nyc-14.jpg" alt="The angel of Bethesda Fountain with rowboats behind"></button>
+      <button type="button"><img src="media/nyc-15.jpg" alt="A guitarist playing under the arches of Bethesda Terrace"></button>
+      <button type="button"><img src="media/nyc-16.jpg" alt="Paintings of the city on display below a stone balustrade"></button>
+    </div>
+    <p>Children laughed as street performers filled the air with shimmering bubbles — fragile rainbows drifting upward to burst against the treetops. A white horse, harnessed for carriage rides, stood still on Olmsted &amp; Vaux Way, its presence like something from another century. Artists were everywhere — one sketching portraits, another painting fiery cityscapes of New York sunsets. Each seemed determined to capture what cameras could not: the feeling of being here, in this moment.</p>
+    <div class="grid">
+      <button type="button"><img src="media/nyc-17.jpg" alt="A giant iridescent soap bubble in Central Park"></button>
+      <button type="button"><img src="media/nyc-18.jpg" alt="A white carriage horse at Olmsted and Vaux Way"></button>
+      <button type="button"><img src="media/nyc-19.jpg" alt="A street artist sketching a portrait"></button>
+    </div>
+
+    <h3>Icons in Steel and Stone</h3>
+    <p>Grand Central Terminal glowed like a palace. The famous four-sided clock ticked beneath chandeliers that looked like jeweled crowns, light bouncing against gilded frames. Every detail whispered of old-world grandeur. The Chrysler Building towered above, its Art Deco crown glittering against the bluest sky I’ve ever seen. Few buildings have such presence — a mix of elegance and defiance. Nearby, a weathered sign simply read “To Station and Street,” its letters worn but unyielding, a reminder of the millions who had passed through these halls before me.</p>
+    <div class="grid">
+      <button type="button"><img src="media/nyc-20.jpg" alt="A weathered sign reading To Station and Street"></button>
+      <button type="button"><img src="media/nyc-21.jpg" alt="The Grand Central clock beneath a chandelier"></button>
+      <button type="button"><img src="media/nyc-22.jpg" alt="The crown of the Chrysler Building against a deep blue sky"></button>
+    </div>
+    <p>On Fifth Avenue, the Gothic arches of St. Patrick’s Cathedral rose in stark contrast to the glass towers around it. And at Rockefeller Center, Prometheus reclined in gold, flames rising behind him, fountains dancing at his feet. Both places were less about religion or myth, and more about the city’s devotion to grandeur. Hudson Yards gave me the Vessel — a honeycomb structure gleaming bronze, standing tall against a canyon of skyscrapers. Behind it, the Empire State Building peeked through like a proud guardian of the skyline.</p>
+    <div class="grid">
+      <button type="button"><img src="media/nyc-23.jpg" alt="A Manhattan street canyon with people crossing"></button>
+      <button type="button"><img src="media/nyc-24.jpg" alt="A seated bronze statue beneath a carved stone dome"></button>
+      <button type="button"><img src="media/nyc-25.jpg" alt="The golden Prometheus statue at Rockefeller Center"></button>
+    </div>
+
+    <h3>Nights That Burn</h3>
+    <p>As the sun dipped, the city didn’t rest — it ignited. Times Square exploded in light and color, billboards stacked upon billboards, each demanding attention. Crowds surged through the square, everyone bathed in the glow of neon. Not far away, Radio City Music Hall pulsed in pink and blue neon, a beacon of nostalgia from the city’s golden age of entertainment. Standing there, I could almost hear echoes of performers who had graced its stage across decades.</p>
+    <div class="grid">
+      <button type="button"><img src="media/nyc-26.jpg" alt="American flags hanging inside the Oculus"></button>
+      <button type="button"><img src="media/nyc-27.jpg" alt="The neon sign of Radio City Music Hall at night"></button>
+      <button type="button"><img src="media/nyc-28.jpg" alt="Times Square billboards at night"></button>
+    </div>
+    <p>In three days, New York had given me more than just places to see — it had handed me stories to keep. Bridges that carried the weight of centuries. Murals that shouted of peace and protest. Parks where music, laughter, and bubbles coexisted. Towers that reached for eternity. Neon that refused to let the night be dark.</p>
+    <p>New York doesn’t allow you to remain a spectator. It writes you into its narrative — in reflections on café doors, in footsteps across wooden bridges, in the glow of skyscrapers mirrored against clouds. And as I left, I realized something simple: I had come to see New York, but what happened is that New York had seen me, too.</p>
+    <p class="small muted">All my photos are free to use anywhere. All of them were captured with a Samsung Galaxy S24 Ultra.</p>
+  </div>
+</section>
+
+</main>
+
+<style>
+.foot{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:.9rem}
+</style>
+<footer class="foot"><div class="wrap">© 2026 Sultanus Salehin · CI4R Lab, Engineering Building II, NC State University, Raleigh, NC · <a href="mailto:ssalehi@ncsu.edu">ssalehi@ncsu.edu</a></div></footer>
+
+<div id="lightbox" hidden role="dialog" aria-label="Photo, enlarged"><img alt=""></div>
+
+<script>
+/* ---------- Light and dark ---------- */
+(function () {
+  var btn = document.getElementById('theme'), root = document.documentElement, KEY = 'ss-site-theme';
+  function current() {
+    var a = root.getAttribute('data-theme');
+    if (a === 'dark' || a === 'light') return a;
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  function label() { btn.textContent = current() === 'dark' ? 'Light' : 'Dark'; }
+  try { var saved = localStorage.getItem(KEY); if (saved === 'dark' || saved === 'light') root.setAttribute('data-theme', saved); } catch (e) {}
+  label();
+  btn.addEventListener('click', function () {
+    var next = current() === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem(KEY, next); } catch (e) {}
+    label(); window.dispatchEvent(new Event('resize'));
+  });
+})();
+
+/* ---------- Pages: show the one named in the address ---------- */
+(function () {
+  var pages = [].slice.call(document.querySelectorAll('.page'));
+  var links = [].slice.call(document.querySelectorAll('.nav a'));
+  function show(scroll) {
+    var id = (location.hash || '#about').slice(1), ok = pages.some(function (p) { return p.id === id; });
+    if (!ok) id = 'about';
+    pages.forEach(function (p) { p.hidden = p.id !== id; });
+    links.forEach(function (a) { if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current'); });
+    if (scroll) window.scrollTo(0, 0);
+    window.dispatchEvent(new Event('resize'));
+  }
+  window.addEventListener('hashchange', function () { show(true); });
+  show(true);
+})();
+
+/* ---------- Publication filter ---------- */
+(function () {
+  var bar = document.getElementById('pub-filters'), list = document.getElementById('pub-list');
+  if (!bar || !list) return;
+  bar.addEventListener('click', function (e) {
+    var b = e.target.closest('button'); if (!b) return;
+    var f = b.getAttribute('data-f');
+    [].forEach.call(bar.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    [].forEach.call(list.querySelectorAll('li'), function (li) { li.hidden = !(f === 'all' || li.getAttribute('data-k') === f); });
+    [].forEach.call(list.querySelectorAll('.yr'), function (h) {
+      var ul = h.nextElementSibling; h.hidden = ul.hidden = !ul.querySelector('li:not([hidden])');
+    });
+  });
+})();
+
+/* ---------- Demo recordings picker ---------- */
+(function () {
+  var rec = document.getElementById('rec'), cap = document.getElementById('rec-cap');
+  if (!rec) return;
+  var names = { toward: 'walk toward', away: 'walk away', march: 'marching', short: 'short-step walk', cane: 'walk with cane' };
+  var state = { b: 'b6', a: 'toward' };
+  function press(group, attr, val) { [].forEach.call(group.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute(attr) === val)); }); }
+  function load() {
+    var f = 'media/' + state.b + '-' + state.a;
+    rec.pause(); rec.poster = f + '.jpg'; rec.src = f + '.mp4';
+    cap.textContent = state.b === 'b6' ? 'Gypsum + 6 PVC, ' + names[state.a] + '. Natural speed.' : 'Gypsum + 10 PVC, ' + names[state.a] + '. Played at 1.5× speed.';
+    var p = rec.play(); if (p && p.catch) p.catch(function () {});
+  }
+  var gb = document.getElementById('pick-barrier'), ga = document.getElementById('pick-activity');
+  gb.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; state.b = b.getAttribute('data-b'); press(gb, 'data-b', state.b); load(); });
+  ga.addEventListener('click', function (e) { var b = e.target.closest('button'); if (!b) return; state.a = b.getAttribute('data-a'); press(ga, 'data-a', state.a); load(); });
+})();
+
+/* ---------- Photo lightbox ---------- */
+(function () {
+  var box = document.getElementById('lightbox'), big = box.querySelector('img'), from = null;
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('.grid button');
+    if (b) { var im = b.querySelector('img'); big.src = im.src; big.alt = im.alt; box.hidden = false; from = b; return; }
+    if (!box.hidden && e.target.closest('#lightbox')) close();
+  });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !box.hidden) close(); });
+  function close() { box.hidden = true; big.removeAttribute('src'); if (from) from.focus(); }
+})();
+
+/* ---------- Play with radar: walking model -> skeleton + micro-Doppler ---------- */
+(function () {
+  var scene = document.getElementById('scene'), spec = document.getElementById('spec');
+  if (!scene || !spec || !scene.getContext) return;
+  var sctx = scene.getContext('2d'), pctx = spec.getContext('2d');
+  var COLS = 300, ROWS = 96, VMAX = 4.5, DT = 1 / 30, V0 = 1.45, F = 0.9, CYCLE = 16;
+  var buf = document.createElement('canvas'); buf.width = COLS; buf.height = ROWS;
+  var bctx = buf.getContext('2d');
+  var col = bctx.createImageData(1, ROWS), acc = new Float32Array(ROWS);
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // jet colour map, the convention for micro-Doppler figures
+  var lut = new Uint8ClampedArray(256 * 3);
+  for (var i = 0; i < 256; i++) {
+    var v = i / 255, c = function (x) { return Math.max(0, Math.min(1, x)); };
+    lut[i * 3] = 255 * c(1.5 - Math.abs(4 * v - 3));
+    lut[i * 3 + 1] = 255 * c(1.5 - Math.abs(4 * v - 2));
+    lut[i * 3 + 2] = 255 * c(1.5 - Math.abs(4 * v - 1));
+  }
+
+  var t = 0, ph = 0, dist = 0, wall = false, wallP = 0;
+
+  function dir(time) {
+    var u = ((time % CYCLE) + CYCLE) % CYCLE;
+    if (u < 6.5) return 1;
+    if (u < 8) return Math.cos((u - 6.5) / 1.5 * Math.PI);
+    if (u < 14.5) return -1;
+    return -Math.cos((u - 14.5) / 1.5 * Math.PI);
+  }
+
+  // Body-frame pose: x forward, y up, metres. Returns the 14 joints.
+  function pose(p, a) {
+    var hipY = 0.93 + 0.02 * a * Math.cos(2 * p);
+    var L1 = 0.44, L2 = 0.44, T = 0.52, U = 0.29, FA = 0.26, lean = 0.06 * a;
+    var neck = [T * Math.sin(lean), hipY + T * Math.cos(lean)];
+    var head = [neck[0] + 0.03 * a, neck[1] + 0.2];
+    function leg(o, off) {
+      var th = 0.36 * a * Math.sin(p + o);
+      var fl = 0.08 + 0.75 * a * Math.pow(Math.max(0, Math.cos(p + o + 0.35)), 2);
+      var kx = off + L1 * Math.sin(th), ky = hipY - L1 * Math.cos(th), sa = th - fl;
+      return [[off, hipY], [kx, ky], [kx + L2 * Math.sin(sa), ky - L2 * Math.cos(sa)]];
+    }
+    function arm(o, off) {
+      var al = -0.4 * a * Math.sin(p + o) + 0.03, sx = neck[0] + off, sy = neck[1] - 0.05;
+      var ex = sx + U * Math.sin(al), ey = sy - U * Math.cos(al), fa = al + 0.2 + 0.25 * a;
+      return [[sx, sy], [ex, ey], [ex + FA * Math.sin(fa), ey - FA * Math.cos(fa)]];
+    }
+    return { head: head, neck: neck, L: leg(0, 0.02), R: leg(Math.PI, -0.02), LA: arm(0, 0.02), RA: arm(Math.PI, -0.02) };
+  }
+
+  function addPoint(vel, w) {
+    var r = (VMAX - vel) / (2 * VMAX) * (ROWS - 1), s = 1.3;
+    var lo = Math.max(0, Math.floor(r - 5)), hi = Math.min(ROWS - 1, Math.ceil(r + 5));
+    for (var k = lo; k <= hi; k++) { var d = (k - r) / s; acc[k] += w * Math.exp(-0.5 * d * d); }
+  }
+  function addSeg(a0, a1, b0, b1, om, sgn, a, n, w) {
+    for (var k = 0; k <= n; k++) {
+      var f = k / n, x0 = a0[0] + (a1[0] - a0[0]) * f, x1 = b0[0] + (b1[0] - b0[0]) * f;
+      addPoint(sgn * (V0 * a + (x1 - x0) / 0.02 * om), w);
+    }
+  }
+
+  function step() {
+    var s = dir(t), a = Math.abs(s), sgn = s >= 0 ? 1 : -1, om = 2 * Math.PI * F * a;
+    var p0 = pose(ph, a), p1 = pose(ph + 0.02, a);
+    acc.fill(0);
+    addSeg(p0.L[0], p0.neck, p1.L[0], p1.neck, om, sgn, a, 6, 0.24);
+    addSeg(p0.neck, p0.head, p1.neck, p1.head, om, sgn, a, 2, 0.14);
+    ['L', 'R'].forEach(function (k) {
+      addSeg(p0[k][0], p0[k][1], p1[k][0], p1[k][1], om, sgn, a, 4, 0.2);
+      addSeg(p0[k][1], p0[k][2], p1[k][1], p1[k][2], om, sgn, a, 5, 0.15);
+    });
+    ['LA', 'RA'].forEach(function (k) {
+      addSeg(p0[k][0], p0[k][1], p1[k][0], p1[k][1], om, sgn, a, 3, 0.1);
+      addSeg(p0[k][1], p0[k][2], p1[k][1], p1[k][2], om, sgn, a, 3, 0.09);
+    });
+    var gain = 1.25 - 0.8 * wallP, noise = 0.07 + 0.1 * wallP;
+    for (var r = 0; r < ROWS; r++) {
+      var I = 0.88 * (1 - Math.exp(-acc[r] * gain)) + Math.random() * noise;
+      var q = Math.max(0, Math.min(255, (I * 255) | 0)) * 3;
+      col.data[r * 4] = lut[q]; col.data[r * 4 + 1] = lut[q + 1]; col.data[r * 4 + 2] = lut[q + 2]; col.data[r * 4 + 3] = 255;
+    }
+    bctx.globalCompositeOperation = 'copy';
+    bctx.drawImage(buf, -1, 0);
+    bctx.globalCompositeOperation = 'source-over';
+    bctx.putImageData(col, COLS - 1, 0);
+    ph += om * DT; dist += V0 * a * DT; t += DT;
+    wallP += ((wall ? 1 : 0) - wallP) * (reduce ? 1 : 0.09);
+  }
+
+  function fit(cv) {
+    var dpr = Math.min(2, window.devicePixelRatio || 1), w = cv.clientWidth, h = cv.clientHeight;
+    if (cv.width !== Math.round(w * dpr) || cv.height !== Math.round(h * dpr)) { cv.width = Math.round(w * dpr); cv.height = Math.round(h * dpr); }
+    return [w, h, dpr];
+  }
+
+  function draw() {
+    if (!spec.clientWidth) return;           // page not shown yet
+    var css = getComputedStyle(document.documentElement);
+    var ink = css.getPropertyValue('--text').trim(), line = css.getPropertyValue('--line').trim(),
+        soft = css.getPropertyValue('--soft').trim(), accent = css.getPropertyValue('--accent').trim(),
+        muted = css.getPropertyValue('--muted').trim(), bg = css.getPropertyValue('--bg').trim();
+    var d = fit(spec), w = d[0], h = d[1];
+    pctx.setTransform(d[2], 0, 0, d[2], 0, 0);
+    pctx.imageSmoothingEnabled = true;
+    pctx.drawImage(buf, 0, 0, w, h);
+    pctx.strokeStyle = 'rgba(255,255,255,.35)'; pctx.setLineDash([3, 5]); pctx.lineWidth = 1;
+    pctx.beginPath(); pctx.moveTo(0, h / 2); pctx.lineTo(w, h / 2); pctx.stroke(); pctx.setLineDash([]);
+
+    d = fit(scene); w = d[0]; h = d[1];
+    sctx.setTransform(d[2], 0, 0, d[2], 0, 0);
+    sctx.clearRect(0, 0, w, h);
+    var floor = h * 0.9, sc = (h * 0.72) / 1.75, cx = w * 0.5;
+    var s = dir(t), a = Math.abs(s), xf = -s, P = pose(ph, a);
+    function X(p) { return cx + p[0] * sc * xf; } function Y(p) { return floor - p[1] * sc; }
+    sctx.strokeStyle = line; sctx.lineWidth = 1; sctx.beginPath(); sctx.moveTo(0, floor); sctx.lineTo(w, floor); sctx.stroke();
+    var gap = 0.5 * sc, o = ((dist * sc * (s >= 0 ? 1 : -1)) % gap + gap) % gap;
+    sctx.beginPath(); for (var x = o - gap; x < w + gap; x += gap) { sctx.moveTo(x, floor); sctx.lineTo(x, floor + 5); } sctx.stroke();
+    function chain(pts, lw, style, alpha) { sctx.globalAlpha = alpha; sctx.lineWidth = lw; sctx.strokeStyle = style; sctx.lineCap = 'round'; sctx.lineJoin = 'round'; sctx.beginPath(); sctx.moveTo(X(pts[0]), Y(pts[0])); for (var k = 1; k < pts.length; k++) sctx.lineTo(X(pts[k]), Y(pts[k])); sctx.stroke(); sctx.globalAlpha = 1; }
+    var hipC = [0, P.L[0][1]];
+    chain(P.R, 0.13 * sc, ink, 0.09); chain(P.RA, 0.09 * sc, ink, 0.09);
+    chain([hipC, P.neck], 0.26 * sc, ink, 0.14);
+    chain(P.L, 0.13 * sc, ink, 0.14); chain(P.LA, 0.09 * sc, ink, 0.14);
+    sctx.globalAlpha = 0.14; sctx.fillStyle = ink; sctx.beginPath(); sctx.arc(X(P.head), Y(P.head), 0.115 * sc, 0, 7); sctx.fill(); sctx.globalAlpha = 1;
+    chain(P.R, 1.5, accent, 0.5); chain(P.RA, 1.5, accent, 0.5);
+    chain([P.head, P.neck, hipC], 2, accent, 1); chain(P.L, 2, accent, 1); chain(P.LA, 2, accent, 1);
+    var joints = [P.head, P.neck].concat(P.LA, P.RA, P.L, P.R);
+    for (var j = 0; j < joints.length; j++) { sctx.fillStyle = bg; sctx.strokeStyle = accent; sctx.lineWidth = 1.5; sctx.beginPath(); sctx.arc(X(joints[j]), Y(joints[j]), 3, 0, 7); sctx.fill(); sctx.stroke(); }
+    sctx.font = '12px Roboto, sans-serif'; sctx.fillStyle = muted; sctx.textAlign = 'left';
+    sctx.fillText('14 joints, radar estimate', 10, h - 8);
+    if (wallP > 0.002) {
+      var e = 1 - Math.pow(1 - wallP, 3), wx = w * (1 - e);
+      sctx.fillStyle = soft; sctx.fillRect(wx, 0, w - wx, h);
+      sctx.strokeStyle = line; sctx.lineWidth = 1; sctx.beginPath();
+      for (var y = 46; y < h; y += 46) { sctx.moveTo(wx, y); sctx.lineTo(w, y); }
+      for (var x2 = wx + 90; x2 < w; x2 += 90) { sctx.moveTo(x2, 0); sctx.lineTo(x2, h); }
+      sctx.moveTo(wx, 0); sctx.lineTo(wx, h); sctx.stroke();
+      if (e > 0.9) { sctx.fillStyle = muted; sctx.textAlign = 'center'; sctx.fillText('gypsum + PVC', w / 2, h / 2); }
+    }
+  }
+
+  var roCam = document.getElementById('ro-cam'), roRadar = document.getElementById('ro-radar'), lastTxt = '';
+  function readout() {
+    var s = dir(t), cls = s > 0.35 ? 'walking toward' : s < -0.35 ? 'walking away' : 'turning';
+    var txt = cls + (wall ? '1' : '0');
+    if (txt === lastTxt) return; lastTxt = txt;
+    roRadar.textContent = cls;
+    roCam.textContent = wall ? 'only the wall' : 'person visible';
+  }
+
+  for (var n = 0; n < COLS; n++) step();   // start with a full 10 s of signal
+  draw(); readout();
+
+  var visible = false, last = 0, carry = 0, raf = 0;
+  function frame(now) {
+    raf = 0;
+    if (!visible || document.hidden) return;
+    carry += Math.min(0.1, (now - (last || now)) / 1000); last = now;
+    var stepped = false;
+    while (carry >= DT) { step(); carry -= DT; stepped = true; }
+    if (stepped) { draw(); readout(); }
+    raf = requestAnimationFrame(frame);
+  }
+  function kick() { draw(); if (!raf && !reduce && visible) { last = 0; raf = requestAnimationFrame(frame); } }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(function (es) { visible = es[0].isIntersecting; if (visible) kick(); }).observe(document.getElementById('hero-scope'));
+  } else { visible = true; }
+  document.addEventListener('visibilitychange', kick);
+  window.addEventListener('resize', draw);
+  kick();
+
+  function setWall(on) {
+    wall = on;
+    document.getElementById('wall-on').setAttribute('aria-pressed', String(on));
+    document.getElementById('wall-off').setAttribute('aria-pressed', String(!on));
+    if (reduce) { for (var k = 0; k < 40; k++) step(); draw(); }
+    readout();
+  }
+  document.getElementById('wall-on').addEventListener('click', function () { setWall(true); });
+  document.getElementById('wall-off').addEventListener('click', function () { setWall(false); });
+})();
+</script>
+</body>
+</html>
